@@ -41,6 +41,4 @@ Round processing is reversed from round four to round one: XOR the round key, un
 
 `P[i] = Decrypt(C[i]) XOR C[i-1]`
 
-The caller retains the original byte length if it needs to remove the final zero-padding byte unambiguously.
-
 [Back to overview](../README.md)
