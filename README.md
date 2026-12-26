@@ -63,14 +63,38 @@ These values are from the synthetic demonstration vector. Ciphertext differences
 
 [View demonstration output](tests/demo-output.txt) · [View validation output](tests/test-output.txt)
 
-## Implementation
+## 🚀 How to Run
 
-Run with Java 17 or later:
+### Using Terminal
 
+Requires Java 17 or later.
+
+1. Clone the repository:
 ```bash
-java src/SymmetricCipher.java
-java src/SymmetricCipher.java --test
+git clone https://github.com/menahals/symmetric-block-cipher.git
 ```
+
+2. Navigate to the project folder:
+```bash
+cd symmetric-block-cipher
+```
+
+3. Compile the program:
+```bash
+javac src/SymmetricCipher.java
+```
+
+4. Run the program:
+```bash
+java -cp src SymmetricCipher
+```
+
+5. Run the validation tests:
+```bash
+java -cp src SymmetricCipher --test
+```
+
+## Documentation
 
 - [Java implementation](src/SymmetricCipher.java)
 - [Cipher architecture and key schedule](docs/cipher-design.md)
