@@ -1,0 +1,8 @@
+Plaintext: CyberSecurity!
+Demo key: BEEF
+IV: 0000
+Round keys: BEEF 04EB A843 B4F7
+CBC ciphertext: EB459189F04A2CD2ACD9E0B8964C
+Recovered plaintext: CyberSecurity!
+Plaintext-bit test: 4379 -> 4378; ciphertext EB45 -> E2ED; 5/16 bits (31.25%)
+Key-bit test: BEEF -> BEEE; ciphertext EB45 -> 745E; 10/16 bits (62.50%)

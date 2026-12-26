@@ -1,0 +1,3 @@
+PASS: 262144 block round-trips and unique ciphertexts across four synthetic keys.
+PASS: 14 CBC round-trips including empty, odd-length and zero-byte inputs.
+PASS: incomplete ciphertext rejected.
